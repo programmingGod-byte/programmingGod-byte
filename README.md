@@ -1,7 +1,7 @@
 ### Hi, I'm Shivam Kumar
 
 Systems & low-latency **C++20 / Go** engineer at **IIT Mandi**, focused on Linux kernel-bypass I/O, lock-free data structures, concurrent backend services, and performance engineering.  
-Author of ***C++ Latency Lab*** · Writing at [algomesh.in](https://algomesh.in)
+**Portfolio:** [portfolio.algomesh.in](https://portfolio.algomesh.in) · **Book & Writing:** ***C++ Latency Lab*** ([algomesh.in](https://algomesh.in))
 
 ---
 
